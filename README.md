@@ -25,6 +25,7 @@ Feel free to look around my projects and code.
 </p>
 
 ### 🚀 Featured Projects
+* <a href="https://github.com/git-ishaan-kumar/circuitgen" target="_blank">**CircuitGen**</a> — A Python library and CLI for generating circuit schematics from text descriptions or netlists.
 * <a href="https://github.com/git-ishaan-kumar/sixty-second-news" target="_blank">**Sixty Second News**</a> — A news app that provides fast summaries and headlines categorized by topic, allowing users to swipe through breaking news headlines and view original sources.
 * <a href="https://github.com/git-ishaan-kumar/notes-to-flashcards" target="_blank">**Notes to Flashcards**</a> — An AI-powered study tool that converts raw notes and files into customized flashcards, which can be exported directly to platforms like Quizlet and Knowt.
 
