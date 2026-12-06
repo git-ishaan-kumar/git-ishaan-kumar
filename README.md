@@ -34,13 +34,3 @@ Feel free to look around my projects and code.
 * <a href="https://www.deeplearning.ai/courses/chatgpt-prompt-eng" target="_blank">**Prompt Engineering for Developers**</a> — OpenAI
 * <a href="https://www.deeplearning.ai/courses/chatgpt-building-system" target="_blank">**Building Systems with the ChatGPT API**</a> — OpenAI
 * <a href="https://www.deeplearning.ai/courses/pydantic-for-llm-workflows" target="_blank">**Pydantic for LLM Workflows**</a> — DeepLearning.AI
-
-### 👤 My Hobbies & Interests
-* 💻 Coding
-* 🤖 Arduino & Electronics
-* 🧬 Science Competitions and Science Fairs
-* ⚙️ Robotics
-* 🎹 Piano
-* ⚽ Soccer
-* 🗣️ Public Speaking
-* 🏓 Table Tennis
